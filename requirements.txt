@@ -1,0 +1,6 @@
+fastapi==0.128.2
+pypdf==5.9.0
+python-multipart==0.0.29
+uvicorn==0.48.0
+pypdfium2==5.8.0
+Pillow==12.3.0

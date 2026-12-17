@@ -1,0 +1,18 @@
+services:
+  pdf-for-office:
+    build: .
+    ports:
+      - "${PFO_BIND:-127.0.0.1}:${PFO_PORT:-8080}:8000"
+    environment:
+      PFO_WORKERS: "${PFO_WORKERS:-2}"
+      PFO_SLOTS: "${PFO_SLOTS:-1}"
+    restart: unless-stopped
+    mem_limit: ${PFO_MEMORY:-3g}
+    cpus: ${PFO_CPUS:-4}
+    read_only: true
+    tmpfs:
+      - /tmp:size=512m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL

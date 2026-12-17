@@ -1,0 +1,12 @@
+__pycache__
+.pytest_cache
+.venv
+tests
+.git
+
+.env
+.env.*
+.git
+.venv
+*.pdf
+*.zip
